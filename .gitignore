@@ -1,0 +1,7 @@
+.env
+.agent_events.jsonl
+.DS_Store
+__pycache__/
+*.pyc
+workspace/.git/
+workspace/.cache/
